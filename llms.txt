@@ -24,7 +24,7 @@
 ## 风格 styles/
 
 - [styles/INDEX.md](styles/INDEX.md)：风格索引与面板五项对照，按页面类型、行业、气质、密度过滤
-- [styles/motifs.md](styles/motifs.md)：140 条长尾母题词表，默认不推荐，点名或品牌活动场景才启用
+- [styles/motifs.md](styles/motifs.md)：158 条长尾母题词表，默认不推荐，点名或品牌活动场景才启用
 - [暖纸编辑](styles/warm-paper-editorial.md)：米色纸面加衬线标题，内容站到前面
 - [午夜精密](styles/midnight-precision.md)：深色底加细线和等宽数字，工程师的克制
 - [白纸终端](styles/white-terminal.md)：白底、黑字、发丝线，信息密度优先
@@ -76,7 +76,7 @@
 ## 规范 references/
 
 - [反 AI 味清单](references/anti-slop.md)：52 条逐条扫描，默认脸家族 28 到 34，命中即改或登记豁免
-- [交付前自检清单](references/checklist.md)：156 项十六组加审计与换风格台账，门禁四态报告
+- [交付前自检清单](references/checklist.md)：163 项十六组加审计与换风格台账，门禁四态报告
 - [色彩规范](references/color.md)：Radix 色阶、语义令牌、强调配额与对比度底线
 - [排印与文案规范](references/typography.md)：字号阶与最小字号口径、行高行长、混排，及界面文案纪律
 - [布局规范](references/layout.md)：网格、间距阶梯、边框与阴影档位、响应式与约束链
